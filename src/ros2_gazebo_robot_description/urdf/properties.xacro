@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Robot dimensions -->
+  <xacro:property name="chassis_length" value="0.45"/>
+  <xacro:property name="chassis_width" value="0.30"/>
+  <xacro:property name="chassis_height" value="0.15"/>
+  <xacro:property name="chassis_ground_clearance" value="0.05"/>
+
+  <!-- Wheel properties -->
+  <xacro:property name="wheel_radius" value="0.10"/>
+  <xacro:property name="wheel_width" value="0.04"/>
+  <xacro:property name="wheel_y" value="0.18"/>
+  <xacro:property name="wheel_base" value="0.30"/>
+
+  <!-- Material colors -->
+  <material name="chassis_blue">
+    <color rgba="0.1 0.2 0.8 1.0"/>
+  </material>
+  <material name="wheel_dark">
+    <color rgba="0.1 0.1 0.1 1.0"/>
+  </material>
+
+</robot>
